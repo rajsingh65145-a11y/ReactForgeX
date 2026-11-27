@@ -15,7 +15,7 @@ const [expenses, setExpenses] = useState([
         return expenses.reduce((acc, exp) => acc + exp.amount, 0);
     }, [expenses]);   // sirf "expenses" badlने pe recalculate
     
-    return (
+    return (  
         <div>
             <p>Total: {total}</p>
             <button onClick={() => setDarkMode(!darkMode)}>Toggle Dark Mode</button>
